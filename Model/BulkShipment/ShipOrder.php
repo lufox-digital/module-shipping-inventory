@@ -144,7 +144,7 @@ class ShipOrder implements ShipOrderInterface
     {
         $sources = [];
         foreach ($itemQuantities as $sku => $qty) {
-            $sources[] = $this->sourceProvider->getSourcesForSku((int) $orderId, $sku, $qty);
+            $sources[] = $this->sourceProvider->getSourcesForSku((int) $orderId, (string) $sku, $qty);
         }
 
         if (count($sources) > 1) {
