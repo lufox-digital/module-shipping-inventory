@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Changed
 
 - Declare PHP 8.3, 8.4 and 8.5 as supported versions. PHP 8.6 and later are no longer allowed.
+- Lufox Digital GmbH is named as author and support contact.
 
 ### Fixed
 
@@ -16,7 +17,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## 1.4.0
 
-Compatibility release for the netresearch shipping framework 5.0.0
+Compatibility release for the shipping framework `netresearch/module-shipping-core` 5.0.0
 (server-locked shipping option inputs). No functional changes.
 
 ## 1.3.0
@@ -54,13 +55,13 @@ Magento 2.4.7 compatibility release
 
 ### Fixed
 
-- Disregard _Ship Bundle Items_ product setting during inventory source allocation for bundle items, contributed via PR [#2](https://github.com/netresearch/module-shipping-inventory/pull/2)
+- Disregard _Ship Bundle Items_ product setting during inventory source allocation for bundle items, contributed via PR [#2](https://github.com/lufox-digital/module-shipping-inventory/pull/2)
 
 ## 1.1.1
 
 ### Fixed
 
-- Bulk process bundle items, reported via issue [#1](https://github.com/netresearch/module-shipping-inventory/issues/1)
+- Bulk process bundle items, reported via issue [#1](https://github.com/lufox-digital/module-shipping-inventory/issues/1)
 
 ## 1.1.0
 

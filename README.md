@@ -1,7 +1,7 @@
-Netresearch Shipping Inventory Extension
+Lufox Shipping Inventory Extension
 ========================================
 
-The Netresearch shipping inventory package adds Magento Inventory capabilities to the Netresearch shipping modules.
+The Lufox shipping inventory package adds Magento Inventory capabilities to the Lufox shipping modules.
 
 It is not intended to be used standalone.
 
@@ -30,4 +30,4 @@ License
 Copyright
 ---------
 
-(c) 2022 Netresearch DTT GmbH
+Copyright (c) 2022-2026 [Lufox Digital GmbH](https://www.lufox.de/)
