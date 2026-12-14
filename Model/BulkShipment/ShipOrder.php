@@ -124,9 +124,7 @@ class ShipOrder implements ShipOrderInterface
 
         $orderItems = array_filter(
             $order->getAllItems(),
-            static function (OrderItemInterface $orderItem) use ($requestedItemIds): bool {
-                return in_array($orderItem->getId(), $requestedItemIds);
-            }
+            static fn(OrderItemInterface $orderItem): bool => in_array($orderItem->getId(), $requestedItemIds)
         );
 
         return $this->getQuantitiesFromOrderItems($orderItems);
@@ -184,14 +182,10 @@ class ShipOrder implements ShipOrderInterface
         array $packages = [],
         ?ShipmentCreationArgumentsInterface $arguments = null
     ) {
-        if ($arguments === null) {
-            $arguments = $this->argumentsFactory->create();
-        }
+        $arguments ??= $this->argumentsFactory->create();
 
         $argumentsExtension = $arguments->getExtensionAttributes();
-        if ($argumentsExtension === null) {
-            $argumentsExtension = $this->argumentsExtensionFactory->create();
-        }
+        $argumentsExtension ??= $this->argumentsExtensionFactory->create();
 
         // collect items to ship
         $order = $this->orderRepository->get((int) $orderId);

@@ -21,7 +21,7 @@
     ]
   },
   "require": {
-    "php": "^8.3.0 || ^8.4.0",
+    "php": "~8.3.0||~8.4.0||~8.5.0",
     "magento/framework": "^103.0.8",
     "magento/module-bundle": "^101.0.8",
     "magento/module-catalog": "^104.0.8",

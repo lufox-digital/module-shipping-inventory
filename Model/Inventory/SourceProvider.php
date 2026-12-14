@@ -69,9 +69,7 @@ class SourceProvider
         $sourceSelectionResult = $this->sourceSelectionService->execute($inventoryRequest, $algorithmCode);
 
         return array_map(
-            static function (SourceSelectionItemInterface $item) {
-                return $item->getSourceCode();
-            },
+            static fn(SourceSelectionItemInterface $item) => $item->getSourceCode(),
             $sourceSelectionResult->getSourceSelectionItems()
         );
     }
