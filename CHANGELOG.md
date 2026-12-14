@@ -10,6 +10,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 - Declare PHP 8.3, 8.4 and 8.5 as supported versions. PHP 8.6 and later are no longer allowed.
 
+### Fixed
+
+- Shipment creation via order grid mass action failing with a `TypeError` for products with a numeric SKU, reported via [#8](https://github.com/lufox-digital/module-shipping-inventory/issues/8), fix contributed by [@nige-one](https://github.com/nige-one) in [#9](https://github.com/lufox-digital/module-shipping-inventory/pull/9).
+
 ## 1.4.0
 
 Compatibility release for the netresearch shipping framework 5.0.0
