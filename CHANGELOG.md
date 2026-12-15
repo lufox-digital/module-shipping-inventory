@@ -4,12 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
-## Unreleased
+## 1.4.1
 
 ### Changed
 
 - Declare PHP 8.3, 8.4 and 8.5 as supported versions. PHP 8.6 and later are no longer allowed.
-- Lufox Digital GmbH is named as author and support contact.
 
 ### Fixed
 
